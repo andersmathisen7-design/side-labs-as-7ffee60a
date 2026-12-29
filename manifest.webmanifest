@@ -1,0 +1,25 @@
+{
+  "name": "Labs AS",
+  "short_name": "Labs AS",
+  "description": "Labs AS er en snekkerbedrift i Oslo. Send oss en e-post og fortell hva du vil ha gjort, så ser vi på jobben.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c4532d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
